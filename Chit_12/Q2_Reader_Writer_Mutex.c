@@ -88,7 +88,8 @@ int main() {
 }
 
 /*
-Compile & Run (Linux):
+Compile & Run (Ubuntu):
+cd Chit_12
 gcc Q2_Reader_Writer_Mutex.c -o q2 -lpthread
 ./q2
 

@@ -46,7 +46,8 @@ int main() {
 }
 
 /*
-Compile & Run (Linux):
+Compile & Run (Ubuntu):
+cd Chit_09
 gcc Q1_Semaphore_Mutex_Lock.c -o q1 -lpthread
 ./q1
 

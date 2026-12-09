@@ -47,7 +47,8 @@ int main() {
 }
 
 /*
-Compile & Run (Linux):
+Compile & Run (Ubuntu):
+cd Chit_19
 gcc Q1_Semaphore_Wait_Signal.c -o q1 -lpthread
 ./q1
 

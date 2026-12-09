@@ -48,7 +48,8 @@ int main() {
 }
 
 /*
-Compile & Run (Linux):
+Compile & Run (Ubuntu):
+cd Chit_17
 gcc Q1_Single_Reader_Writer_Semaphore.c -o q1 -lpthread
 ./q1
 

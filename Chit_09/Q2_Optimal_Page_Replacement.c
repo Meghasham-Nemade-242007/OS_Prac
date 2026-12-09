@@ -82,6 +82,11 @@ int main() {
 }
 
 /*
+Compile & Run (Ubuntu):
+cd Chit_09
+gcc Q2_Optimal_Page_Replacement.c -o q2
+./q2
+
 Sample Input:
 Enter number of frames: 3
 Enter number of pages in reference string: 12

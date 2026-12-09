@@ -27,7 +27,8 @@ int main() {
 }
 
 /*
-Compile & Run (Linux):
+Compile & Run (Ubuntu):
+cd Chit_11
 gcc Q1_Fork_Execve.c -o q1
 ./q1
 

@@ -45,7 +45,8 @@ int main() {
 }
 
 /*
-Compile & Run (Linux):
+Compile & Run (Ubuntu):
+cd Chit_02
 gcc Q1_Fork_Wait_Sort.c -o q1
 ./q1
 

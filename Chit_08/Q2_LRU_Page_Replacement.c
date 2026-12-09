@@ -80,6 +80,11 @@ int main() {
 }
 
 /*
+Compile & Run (Ubuntu):
+cd Chit_08
+gcc Q2_LRU_Page_Replacement.c -o q2
+./q2
+
 Sample Input:
 Enter number of frames (minimum 3): 3
 Enter number of pages in reference string: 12

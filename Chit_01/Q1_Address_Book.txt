@@ -55,6 +55,11 @@ do
     esac
 done
 
+# Run (Ubuntu):
+# cd Chit_01
+# bash Q1_Address_Book.txt
+# (Or: cp Q1_Address_Book.txt address_book.sh && chmod +x address_book.sh && ./address_book.sh)
+#
 # Sample Input & Output:
 #
 # --- Address Book Menu ---

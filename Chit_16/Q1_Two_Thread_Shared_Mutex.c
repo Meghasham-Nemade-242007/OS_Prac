@@ -56,7 +56,8 @@ int main() {
 }
 
 /*
-Compile & Run (Linux):
+Compile & Run (Ubuntu):
+cd Chit_16
 gcc Q1_Two_Thread_Shared_Mutex.c -o q1 -lpthread
 ./q1
 

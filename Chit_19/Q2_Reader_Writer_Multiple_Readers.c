@@ -86,7 +86,8 @@ int main() {
 }
 
 /*
-Compile & Run (Linux):
+Compile & Run (Ubuntu):
+cd Chit_19
 gcc Q2_Reader_Writer_Multiple_Readers.c -o q2 -lpthread
 ./q2
 

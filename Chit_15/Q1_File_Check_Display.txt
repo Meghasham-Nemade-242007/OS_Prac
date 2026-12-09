@@ -12,6 +12,11 @@ else
     echo "File '$fname' does not exist."
 fi
 
+# Run (Ubuntu):
+# cd Chit_15
+# bash Q1_File_Check_Display.txt
+# (Or: cp Q1_File_Check_Display.txt check_file.sh && chmod +x check_file.sh && ./check_file.sh)
+#
 # Sample Input & Output:
 #
 # Enter filename: notes.txt

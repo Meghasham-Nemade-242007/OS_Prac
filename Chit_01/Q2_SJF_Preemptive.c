@@ -55,6 +55,11 @@ int main() {
 }
 
 /*
+Compile & Run (Ubuntu):
+cd Chit_01
+gcc Q2_SJF_Preemptive.c -o q2
+./q2
+
 Sample Input:
 Enter number of processes: 4
 Enter Arrival Time and Burst Time for P1: 0 8

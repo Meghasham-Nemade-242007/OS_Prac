@@ -48,7 +48,8 @@ int main() {
 }
 
 /*
-Compile & Run (Linux):
+Compile & Run (Ubuntu):
+cd Chit_04
 gcc Q1_Pipe_Vowel_Count.c -o q1
 ./q1
 

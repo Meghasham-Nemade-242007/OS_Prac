@@ -47,7 +47,8 @@ int main() {
 }
 
 /*
-Compile & Run (Linux):
+Compile & Run (Ubuntu):
+cd Chit_12
 gcc Q1_Pthread_Alternate_Print.c -o q1 -lpthread
 ./q1
 

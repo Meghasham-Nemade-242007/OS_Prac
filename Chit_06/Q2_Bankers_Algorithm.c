@@ -79,6 +79,11 @@ int main() {
 }
 
 /*
+Compile & Run (Ubuntu):
+cd Chit_06
+gcc Q2_Bankers_Algorithm.c -o q2
+./q2
+
 Sample Input:
 Enter number of processes: 5
 Enter number of resource types: 3

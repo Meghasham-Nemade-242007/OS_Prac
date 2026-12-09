@@ -129,6 +129,11 @@ int main() {
 }
 
 /*
+Compile & Run (Ubuntu):
+cd Chit_17
+gcc Q2_Page_Replacement_Comparison.c -o q2
+./q2
+
 Sample Input:
 Enter number of frames: 3
 Enter number of pages: 12

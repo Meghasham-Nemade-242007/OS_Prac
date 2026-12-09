@@ -75,6 +75,11 @@ int main() {
 }
 
 /*
+Compile & Run (Ubuntu):
+cd Chit_04
+gcc Q2_Round_Robin.c -o q2
+./q2
+
 Sample Input:
 Enter number of processes: 3
 Enter Arrival Time and Burst Time for P1: 0 6

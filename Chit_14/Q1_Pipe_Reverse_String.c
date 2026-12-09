@@ -45,7 +45,8 @@ int main() {
 }
 
 /*
-Compile & Run (Linux):
+Compile & Run (Ubuntu):
+cd Chit_14
 gcc Q1_Pipe_Reverse_String.c -o q1
 ./q1
 

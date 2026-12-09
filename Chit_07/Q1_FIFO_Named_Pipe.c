@@ -67,7 +67,8 @@ int main(int argc, char *argv[]) {
 }
 
 /*
-Compile & Run (Linux):
+Compile & Run (Ubuntu):
+cd Chit_07
 gcc Q1_FIFO_Named_Pipe.c -o q1
 
 Option 1 (Single run using fork):

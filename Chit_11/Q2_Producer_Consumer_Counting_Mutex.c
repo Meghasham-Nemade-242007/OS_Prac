@@ -68,7 +68,8 @@ int main() {
 }
 
 /*
-Compile & Run (Linux):
+Compile & Run (Ubuntu):
+cd Chit_11
 gcc Q2_Producer_Consumer_Counting_Mutex.c -o q2 -lpthread
 ./q2
 

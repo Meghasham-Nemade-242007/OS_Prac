@@ -57,6 +57,11 @@ do
     esac
 done
 
+# Run (Ubuntu):
+# cd Chit_18
+# bash Q1_File_Operations_Menu.txt
+# (Or: cp Q1_File_Operations_Menu.txt file_ops.sh && chmod +x file_ops.sh && ./file_ops.sh)
+#
 # Sample Input & Output:
 #
 # --- File Operations Menu ---

@@ -68,7 +68,8 @@ int main() {
 }
 
 /*
-Compile & Run (Linux):
+Compile & Run (Ubuntu):
+cd Chit_05
 gcc Q2_Producer_Consumer_Semaphores.c -o q2 -lpthread
 ./q2
 

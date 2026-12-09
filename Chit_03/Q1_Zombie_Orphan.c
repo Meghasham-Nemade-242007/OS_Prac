@@ -41,7 +41,8 @@ int main() {
 }
 
 /*
-Compile & Run (Linux):
+Compile & Run (Ubuntu):
+cd Chit_03
 gcc Q1_Zombie_Orphan.c -o q1
 ./q1
 

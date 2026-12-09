@@ -14,6 +14,11 @@ else
     echo "$a is less than $b"
 fi
 
+# Run (Ubuntu):
+# cd Chit_06
+# bash Q1_Arithmetic_Comparison.txt
+# (Or: cp Q1_Arithmetic_Comparison.txt compare.sh && chmod +x compare.sh && ./compare.sh)
+#
 # Sample Input & Output:
 #
 # Enter first number: 25

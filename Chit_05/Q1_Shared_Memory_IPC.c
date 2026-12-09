@@ -46,7 +46,8 @@ int main() {
 }
 
 /*
-Compile & Run (Linux):
+Compile & Run (Ubuntu):
+cd Chit_05
 gcc Q1_Shared_Memory_IPC.c -o q1
 ./q1
 

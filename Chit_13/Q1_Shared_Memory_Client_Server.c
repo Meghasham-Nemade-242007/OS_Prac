@@ -79,7 +79,8 @@ int main(int argc, char *argv[]) {
 }
 
 /*
-Compile & Run (Linux):
+Compile & Run (Ubuntu):
+cd Chit_13
 gcc Q1_Shared_Memory_Client_Server.c -o q1
 ./q1
 

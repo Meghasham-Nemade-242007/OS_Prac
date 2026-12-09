@@ -19,6 +19,11 @@ echo ""
 echo "Records saved in $FILE (append mode). Current contents:"
 cat "$FILE"
 
+# Run (Ubuntu):
+# cd Chit_10
+# bash Q1_Student_Records.txt
+# (Or: cp Q1_Student_Records.txt student_records.sh && chmod +x student_records.sh && ./student_records.sh)
+#
 # Sample Input & Output:
 #
 # How many student records do you want to add? 2

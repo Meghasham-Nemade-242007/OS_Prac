@@ -44,7 +44,8 @@ int main() {
 }
 
 /*
-Compile & Run (Linux):
+Compile & Run (Ubuntu):
+cd Chit_08
 gcc Q1_Parent_Accept_Child_Sort.c -o q1
 ./q1
 

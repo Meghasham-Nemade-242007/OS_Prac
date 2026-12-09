@@ -61,6 +61,11 @@ int main() {
 }
 
 /*
+Compile & Run (Ubuntu):
+cd Chit_13
+gcc Q2_SCAN_Disk.c -o q2
+./q2
+
 Sample Input:
 Enter number of disk requests: 8
 Enter disk request sequence: 98 183 37 122 14 124 65 67
