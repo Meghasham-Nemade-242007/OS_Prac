@@ -1,0 +1,84 @@
+# How to run this shell script:
+# 1. Save as address_book.sh
+# 2. Give execute permission: chmod +x address_book.sh
+# 3. Run: ./address_book.sh
+
+FILE="addressbook.txt"
+
+while true
+do
+    echo ""
+    echo "--- Address Book Menu ---"
+    echo "1. Create Address Book"
+    echo "2. View Address Book"
+    echo "3. Insert Record"
+    echo "4. Delete Record"
+    echo "5. Exit"
+    read -p "Enter your choice: " choice
+
+    case $choice in
+        1)
+            touch "$FILE"
+            echo "Address book '$FILE' created."
+            ;;
+        2)
+            if [ -s "$FILE" ]; then
+                echo "Name | Phone | Email"
+                cat "$FILE"
+            else
+                echo "Address book is empty or does not exist."
+            fi
+            ;;
+        3)
+            read -p "Enter Name: " name
+            read -p "Enter Phone: " phone
+            read -p "Enter Email: " email
+            echo "$name | $phone | $email" >> "$FILE"
+            echo "Record inserted."
+            ;;
+        4)
+            if [ -f "$FILE" ]; then
+                read -p "Enter Name to delete: " dname
+                grep -iv "^$dname |" "$FILE" > temp.txt && mv temp.txt "$FILE"
+                echo "Matching record(s) deleted."
+            else
+                echo "Address book does not exist."
+            fi
+            ;;
+        5)
+            echo "Exiting..."
+            exit 0
+            ;;
+        *)
+            echo "Invalid choice."
+            ;;
+    esac
+done
+
+# Sample Input & Output:
+#
+# --- Address Book Menu ---
+# 1. Create Address Book
+# 2. View Address Book
+# 3. Insert Record
+# 4. Delete Record
+# 5. Exit
+# Enter your choice: 1
+# Address book 'addressbook.txt' created.
+#
+# Enter your choice: 3
+# Enter Name: Alice
+# Enter Phone: 9876543210
+# Enter Email: alice@example.com
+# Record inserted.
+#
+# Enter your choice: 2
+# Name | Phone | Email
+# Alice | 9876543210 | alice@example.com
+#
+# Enter your choice: 4
+# Enter Name to delete: Alice
+# Matching record(s) deleted.
+#
+# Enter your choice: 5
+# Exiting...

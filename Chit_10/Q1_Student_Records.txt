@@ -1,0 +1,34 @@
+# How to run this shell script:
+# 1. Save as student_records.sh
+# 2. Give execute permission: chmod +x student_records.sh
+# 3. Run: ./student_records.sh
+
+FILE="students.txt"
+
+read -p "How many student records do you want to add? " n
+
+for (( i=1; i<=n; i++ ))
+do
+    echo "Student $i:"
+    read -p "Enter Roll Number: " roll
+    read -p "Enter Student Name: " name
+    echo "$roll - $name" >> "$FILE"
+done
+
+echo ""
+echo "Records saved in $FILE (append mode). Current contents:"
+cat "$FILE"
+
+# Sample Input & Output:
+#
+# How many student records do you want to add? 2
+# Student 1:
+# Enter Roll Number: 101
+# Enter Student Name: Rahul
+# Student 2:
+# Enter Roll Number: 102
+# Enter Student Name: Priya
+#
+# Records saved in students.txt (append mode). Current contents:
+# 101 - Rahul
+# 102 - Priya

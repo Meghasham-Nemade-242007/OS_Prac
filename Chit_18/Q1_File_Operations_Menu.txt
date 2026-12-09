@@ -1,0 +1,86 @@
+# How to run this shell script:
+# 1. Save as file_ops.sh
+# 2. Give execute permission: chmod +x file_ops.sh
+# 3. Run: ./file_ops.sh
+
+while true
+do
+    echo ""
+    echo "--- File Operations Menu ---"
+    echo "1. Create File"
+    echo "2. Display File"
+    echo "3. Append to File"
+    echo "4. Delete File"
+    echo "5. Exit"
+    read -p "Enter your choice: " ch
+
+    case $ch in
+        1)
+            read -p "Enter filename to create: " fname
+            touch "$fname"
+            echo "File '$fname' created."
+            ;;
+        2)
+            read -p "Enter filename to display: " fname
+            if [ -f "$fname" ]; then
+                cat "$fname"
+            else
+                echo "File does not exist."
+            fi
+            ;;
+        3)
+            read -p "Enter filename to append: " fname
+            if [ -f "$fname" ]; then
+                read -p "Enter text to append: " text
+                echo "$text" >> "$fname"
+                echo "Text appended."
+            else
+                echo "File does not exist."
+            fi
+            ;;
+        4)
+            read -p "Enter filename to delete: " fname
+            if [ -f "$fname" ]; then
+                rm "$fname"
+                echo "File '$fname' deleted."
+            else
+                echo "File does not exist."
+            fi
+            ;;
+        5)
+            echo "Exiting..."
+            exit 0
+            ;;
+        *)
+            echo "Invalid option."
+            ;;
+    esac
+done
+
+# Sample Input & Output:
+#
+# --- File Operations Menu ---
+# 1. Create File
+# 2. Display File
+# 3. Append to File
+# 4. Delete File
+# 5. Exit
+# Enter your choice: 1
+# Enter filename to create: demo.txt
+# File 'demo.txt' created.
+#
+# Enter your choice: 3
+# Enter filename to append: demo.txt
+# Enter text to append: OS Practical
+# Text appended.
+#
+# Enter your choice: 2
+# Enter filename to display: demo.txt
+# OS Practical
+#
+# Enter your choice: 4
+# Enter filename to delete: demo.txt
+# File 'demo.txt' deleted.
+#
+# Enter your choice: 5
+# Exiting...

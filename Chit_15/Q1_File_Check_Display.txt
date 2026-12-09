@@ -1,0 +1,22 @@
+# How to run this shell script:
+# 1. Save as check_file.sh
+# 2. Give execute permission: chmod +x check_file.sh
+# 3. Run: ./check_file.sh
+
+read -p "Enter filename: " fname
+
+if [ -f "$fname" ]; then
+    echo "File '$fname' exists. Contents:"
+    cat "$fname"
+else
+    echo "File '$fname' does not exist."
+fi
+
+# Sample Input & Output:
+#
+# Enter filename: notes.txt
+# File 'notes.txt' exists. Contents:
+# Hello Operating Systems Lab
+#
+# Enter filename: missing.txt
+# File 'missing.txt' does not exist.

@@ -1,0 +1,25 @@
+# How to run this shell script:
+# 1. Save as compare.sh
+# 2. Give execute permission: chmod +x compare.sh
+# 3. Run: ./compare.sh
+
+read -p "Enter first number: " a
+read -p "Enter second number: " b
+
+if [ "$a" -eq "$b" ]; then
+    echo "$a is equal to $b"
+elif [ "$a" -gt "$b" ]; then
+    echo "$a is greater than $b"
+else
+    echo "$a is less than $b"
+fi
+
+# Sample Input & Output:
+#
+# Enter first number: 25
+# Enter second number: 18
+# 25 is greater than 18
+#
+# Enter first number: 10
+# Enter second number: 10
+# 10 is equal to 10
